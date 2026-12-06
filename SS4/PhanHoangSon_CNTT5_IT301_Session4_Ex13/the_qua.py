@@ -84,7 +84,7 @@ def pay_ways_message(amount, values):
         return f"Không ghép được {amount} nghìn đồng từ các thẻ hiện có."
     coin_text = ", ".join(str(coin) for coin in coins)
     return f"Có {ways} cách ghép {amount} nghìn đồng từ các thẻ {coin_text}."
-
+   
 
 def benchmark(amounts, values=(1, 2, 5, 10, 20, 50), number=1):
     """Do hai giai phap bang timeit; tra (amount, giay_v1, giay_v2, cache_v1)."""
